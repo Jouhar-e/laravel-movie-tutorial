@@ -39,12 +39,12 @@ class AppServiceProvider extends ServiceProvider
             // ]);
 
             $menu = [
-                'Home' => '/',
+                'Home' => '/home',
                 'About' => '/about',
                 'Contact' => '/contact',
             ];
 
-            $authenticated = false;
+            $authenticated = true;
 
             if ($authenticated) {
                 $menu = array_merge($menu, [
